@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipShare — Privacy Policy &amp; Policy Changes</title>
+  <meta name="description" content="Privacy Policy and policy change history for the ClipShare Android application (com.clipshare.app)." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141415" media="(prefers-color-scheme: dark)" />
+  <style>
+    /* Tokens follow the app's ui/theme (Theme.kt, Type.kt): graphite neutrals, teal for links and focus only. */
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --card: #ffffff;
+      --raised: #f1f1f2;
+      --text: #171717;
+      --text-secondary: #525252;
+      --text-muted: #737373;
+      --hairline: #e6e6e7;
+      --accent: #006a60;
+      --brand: #006a60;
+      --radius-tag: 4px;
+      --radius-small: 8px;
+      --radius-control: 10px;
+      --radius-card: 14px;
+      --font-sans: Roboto, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Roboto Mono", "Liberation Mono", monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141415;
+        --card: #19191b;
+        --raised: #232325;
+        --text: #ededed;
+        --text-secondary: #a1a1a6;
+        --text-muted: #85858b;
+        --hairline: #2a2a2c;
+        --accent: #4db6a8;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.6;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    strong {
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+      text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+      transition: color 150ms var(--ease), text-decoration-color 150ms var(--ease);
+    }
+
+    a:hover {
+      text-decoration-color: currentColor;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: var(--radius-tag);
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.875em;
+      color: var(--text);
+      background: var(--raised);
+      padding: 1px 4px;
+      border-radius: var(--radius-tag);
+    }
+
+    /* Top bar */
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .topbar-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .brand-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-small);
+      background: var(--brand);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-badge svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: #ffffff;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      min-width: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      white-space: nowrap;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links a {
+      display: block;
+      padding: 4px 0;
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Page */
+
+    /* 680px leaves a card's text column near 68ch, so the cards set the measure. */
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    main section[id] {
+      scroll-margin-top: 72px;
+    }
+
+    .hero {
+      margin-bottom: 32px;
+    }
+
+    .hero-eyebrow {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      color: var(--text-muted);
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 2.25rem;
+      line-height: 2.75rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .hero p {
+      margin: 0 0 24px;
+      max-width: 68ch;
+      color: var(--text-secondary);
+    }
+
+    .meta-row {
+      display: grid;
+      grid-template-columns: repeat(2, max-content);
+      gap: 4px 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline);
+      font-size: 0.8125rem;
+      line-height: 1.25rem;
+      color: var(--text-muted);
+    }
+
+    .meta-value {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--text-secondary);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      line-height: 1.75rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .card h3 {
+      margin: 24px 0 8px;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    .card p:last-child,
+    .card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li::marker {
+      color: var(--text-muted);
+    }
+
+    .notice {
+      background: var(--raised);
+      border-radius: var(--radius-control);
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 0.9375rem;
+      line-height: 1.5rem;
+      color: var(--text-secondary);
+    }
+
+    /* Only the notice's title sits on its own line; bold words inside the text stay inline. */
+    .notice > strong:first-child {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .toc {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.9375rem;
+      line-height: 1.5rem;
+    }
+
+    .toc li {
+      margin: 0;
+    }
+
+    .toc a {
+      display: block;
+      padding: 4px 0;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      color: var(--accent);
+    }
+
+    .changelog-entry {
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-control);
+      padding: 16px;
+      margin-top: 12px;
+    }
+
+    .changelog-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .version-tag,
+    .date-tag {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      line-height: 1.25rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .version-tag {
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .date-tag {
+      color: var(--text-muted);
+    }
+
+    .changelog-entry ul {
+      margin: 0;
+    }
+
+    .changelog-entry li:last-child {
+      margin-bottom: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      line-height: 1.5rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    th:first-child,
+    td:first-child {
+      padding-left: 0;
+    }
+
+    th:last-child,
+    td:last-child {
+      padding-right: 0;
+    }
+
+    th {
+      padding-top: 0;
+      padding-bottom: 8px;
+      font-size: 0.8125rem;
+      line-height: 1.25rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline);
+      text-align: center;
+      font-size: 0.8125rem;
+      line-height: 1.25rem;
+      color: var(--text-muted);
+    }
+
+    footer code {
+      font-size: 1em;
+      color: inherit;
+      background: none;
+      padding: 0;
+    }
+
+    /* Narrow screens: the section links become one scrolling row under the wordmark. */
+    @media (max-width: 679px) {
+      .topbar-inner {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 16px 4px;
+      }
+
+      .nav-links {
+        margin: 0 -16px;
+        padding: 0 16px;
+      }
+
+      main section[id] {
+        scroll-margin-top: 104px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 32px 16px 48px;
+      }
+
+      .hero h1 {
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+      }
+
+      .meta-row {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 20px 16px;
+      }
+
+      th,
+      td {
+        padding: 12px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">
+          <!-- Lucide "clipboard" icon (ISC License), the same mark as the app's wordmark. -->
+          <svg viewBox="0 0 24 24">
+            <rect x="8" y="2" width="8" height="4" rx="1" />
+            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+          </svg>
+        </span>
+        <span>ClipShare</span>
+      </div>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#policy-changes">Policy Changes</a>
+        <a href="#data-collected">Data &amp; Clipboard</a>
+        <a href="#retention">Retention</a>
+        <a href="#third-party">Firebase Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-eyebrow">Privacy policy &amp; policy change notice</span>
+      <h1>ClipShare Privacy Policy</h1>
+      <p>
+        This page explains how <strong>ClipShare</strong> (<code>com.clipshare.app</code>) handles your data,
+        how clipboard sharing works, and how changes to this Privacy Policy are published and tracked.
+      </p>
+      <div class="meta-row">
+        <span>Policy Version: <span class="meta-value">1.0</span></span>
+        <span>Effective Date: <span class="meta-value">December 9, 2026</span></span>
+        <span>App Version: <span class="meta-value">0.1.0</span></span>
+        <span>Contact: <span class="meta-value">niragtshaji1@gmail.com</span></span>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="toc-heading">
+      <h2 id="toc-heading">Quick Navigation</h2>
+      <ul class="toc">
+        <li><a href="#policy-changes">1. Changes to This Privacy Policy &amp; Changelog</a></li>
+        <li><a href="#overview">2. Overview</a></li>
+        <li><a href="#data-collected">3. Data We Process &amp; Clipboard Access</a></li>
+        <li><a href="#retention">4. Data Storage, Retention &amp; Security</a></li>
+        <li><a href="#third-party">5. Third-Party Services (Firebase)</a></li>
+        <li><a href="#permissions">6. App Permissions &amp; Device Backups</a></li>
+        <li><a href="#children">7. Children's Privacy</a></li>
+        <li><a href="#choices">8. Your Choices &amp; Deletion</a></li>
+        <li><a href="#contact">9. Contact Us</a></li>
+      </ul>
+    </section>
+
+    <section class="card" id="policy-changes">
+      <h2>1. Changes to This Privacy Policy &amp; Changelog</h2>
+      <p>
+        We may update this Privacy Policy from time to time—for example, when we introduce new features,
+        adjust data retention behavior, integrate or remove third-party SDKs, or update legal disclosures.
+      </p>
+      <div class="notice">
+        <strong>How Policy Changes Are Communicated</strong>
+        When we make changes to this Privacy Policy, we update the <em>Effective Date</em> and
+        <em>Policy Version</em> at the top of this page and record the exact summary of modifications in the
+        changelog below. For material changes affecting how user data is collected or shared, we will update
+        the policy before or at the time the corresponding app update is released on Google Play.
+      </div>
+      <p>
+        Continued use of ClipShare after an updated Privacy Policy takes effect means you acknowledge the
+        updated policy. If you do not agree with a policy change, you may stop using the app and uninstall it.
+      </p>
+
+      <h3>Privacy Policy Change History</h3>
+      <div class="changelog-entry">
+        <div class="changelog-header">
+          <span class="version-tag">Version 1.0 (Current)</span>
+          <span class="date-tag">Effective December 9, 2026</span>
+        </div>
+        <ul>
+          <li>Initial Privacy Policy published for ClipShare (<code>com.clipshare.app</code> v0.1.0).</li>
+          <li>Documented manual, foreground-only clipboard reading via the <strong>Paste</strong> button.</li>
+          <li>Documented temporary 30-minute session and clip storage in Google Cloud Firestore with automatic TTL expiration.</li>
+          <li>Disclosed use of Firebase Anonymous Authentication and Google Analytics for Firebase.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="overview">
+      <h2>2. Overview</h2>
+      <p>
+        ClipShare is a utility app that lets you share text between devices quickly using a temporary
+        6-digit session code, without requiring an account, email address, or phone number.
+      </p>
+      <p>
+        We do not sell, rent, or trade your personal information, and ClipShare does not display third-party
+        advertisements.
+      </p>
+    </section>
+
+    <section class="card" id="data-collected">
+      <h2>3. Data We Process &amp; Clipboard Access</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>What Is Processed</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>User-Shared Text (Clips)</strong></td>
+            <td>Plain text you paste or type and tap <strong>Send</strong> to share (up to 100,000 characters per clip).</td>
+            <td>Deliver shared text in real time to other devices joined to the same 6-digit session.</td>
+          </tr>
+          <tr>
+            <td><strong>Session Metadata</strong></td>
+            <td>Random 6-digit session code, creation timestamp (<code>createdAt</code>), and expiration timestamp (<code>expiresAt</code>).</td>
+            <td>Create, join, and automatically expire temporary sharing sessions.</td>
+          </tr>
+          <tr>
+            <td><strong>Anonymous User Identifier</strong></td>
+            <td>A random Firebase Anonymous Authentication UID (<code>hostId</code> / <code>senderId</code>).</td>
+            <td>Enforce Firestore access rules and label clips in the UI as <em>This device</em> or <em>Other device</em>.</td>
+          </tr>
+          <tr>
+            <td><strong>App Telemetry (Firebase Analytics)</strong></td>
+            <td>Standard app-instance and device diagnostic/usage metrics collected automatically by the Firebase Analytics SDK (such as app opens, device model, OS version, and approximate region).</td>
+            <td>Understand app stability, basic usage patterns, and compatibility across Android devices.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="notice">
+        <strong>No Silent Background Clipboard Reading</strong>
+        ClipShare never reads your device clipboard silently in the background. On Android, your clipboard is
+        accessed <em>only</em> when the app is open on screen and you explicitly tap the <strong>Paste</strong>
+        button—and nothing is uploaded until you tap <strong>Send</strong>.
+      </div>
+    </section>
+
+    <section class="card" id="retention">
+      <h2>4. Data Storage, Retention &amp; Security</h2>
+      <ul>
+        <li>
+          <strong>30-Minute Session Lifetime:</strong> Each ClipShare session is created with a 30-minute
+          expiration timestamp (<code>expiresAt</code>). Once expired, Firestore security rules block reading
+          or adding clips to that session.
+        </li>
+        <li>
+          <strong>Automatic Deletion (TTL):</strong> Both session documents and clip documents carry an
+          <code>expiresAt</code> timestamp configured for automatic removal by Cloud Firestore's Time-to-Live
+          (TTL) policy.
+        </li>
+        <li>
+          <strong>Transport &amp; Access Rules:</strong> Data is transmitted over encrypted HTTPS/TLS connections
+          to Google Firebase. Firestore security rules block listing all sessions and prohibit clients from
+          updating or deleting existing records.
+        </li>
+        <li>
+          <strong>Important Security Limitation:</strong> Clips are stored in Cloud Firestore as plain text
+          (not end-to-end encrypted). Anyone who enters an active 6-digit session code while the session is
+          live can read clips in that session and post new ones. Please do not share passwords, banking
+          details, or confidential personal information through ClipShare.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="third-party">
+      <h2>5. Third-Party Services (Firebase)</h2>
+      <p>
+        ClipShare relies on <strong>Google Firebase</strong> (operated by Google LLC) to provide backend
+        synchronization, anonymous authentication, and analytics:
+      </p>
+      <ul>
+        <li><strong>Firebase Authentication (Anonymous):</strong> Generates an anonymous install-level user ID without collecting your name, email, or phone number.</li>
+        <li><strong>Cloud Firestore:</strong> Temporarily stores active session metadata and shared text clips.</li>
+        <li><strong>Google Analytics for Firebase:</strong> Collects standard aggregate app and device telemetry.</li>
+      </ul>
+      <p>
+        You can review how Google handles data in Firebase services in the
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security documentation</a>
+        and the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2>6. App Permissions &amp; Device Backups</h2>
+      <ul>
+        <li>
+          <strong>Internet Permission (<code>android.permission.INTERNET</code>):</strong> Used strictly to
+          connect to Firebase services to create sessions, join sessions, and sync shared clips.
+        </li>
+        <li>
+          <strong>No Sensitive Device Permissions:</strong> ClipShare does not request access to your camera,
+          microphone, location, contacts, photos/media, or phone state.
+        </li>
+        <li>
+          <strong>Android Auto-Backup Disabled:</strong> <code>android:allowBackup="false"</code> is enabled in
+          the app manifest so app data is not backed up to external device backups.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="children">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        ClipShare is not directed to children under the age of 13 (or the minimum age required by applicable
+        local law). We do not knowingly collect personal information from children. Because sessions require
+        no account registration, we do not verify user ages; if you believe a child has shared personal data
+        via the app, please contact us so we can assist.
+      </p>
+    </section>
+
+    <section class="card" id="choices">
+      <h2>8. Your Choices &amp; Deletion</h2>
+      <ul>
+        <li>
+          <strong>Automatic Expiration:</strong> Shared sessions and clips automatically expire after 30 minutes
+          and are scheduled for automatic deletion via Firestore TTL.
+        </li>
+        <li>
+          <strong>Reset Anonymous ID:</strong> You can clear the app's storage in Android Settings or uninstall
+          ClipShare at any time to remove the local anonymous authentication session from your device.
+        </li>
+        <li>
+          <strong>Requests &amp; Questions:</strong> If you have questions about data deletion or privacy,
+          reach out using the contact email below.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, upcoming or past policy changes, or how ClipShare
+        handles data, please contact:
+      </p>
+      <p>
+        <strong>Developer:</strong> ClipShare Developer<br />
+        <strong>Email:</strong> <a href="mailto:niragtshaji1@gmail.com">niragtshaji1@gmail.com</a><br />
+        <strong>Application ID:</strong> <code>com.clipshare.app</code>
+      </p>
+    </section>
+
+    <footer>
+      ClipShare (<code>com.clipshare.app</code>) &middot; Privacy Policy v1.0 &middot; Last updated December 9, 2026
+    </footer>
+  </main>
+</body>
+</html>
